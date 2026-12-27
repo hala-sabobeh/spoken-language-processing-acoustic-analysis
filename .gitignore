@@ -1,0 +1,19 @@
+# Private voice recordings
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated notebook outputs
+figures/
+generated_audio/
+
+# Operating system files
+.DS_Store
+Thumbs.db
